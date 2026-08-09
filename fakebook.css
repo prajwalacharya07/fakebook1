@@ -383,6 +383,9 @@ body{
 
   .story-section{
     display:flex;
+    justify-content:left;
+
+  
 
   }
 
@@ -445,8 +448,7 @@ body{
    
   }
      .story-profile-section{
-    background-color: darkkhaki;
-    dispaly:inline-block;
+    dispaly:flex;
     margin-top: -160px; 
     margin-left:10px;
 
@@ -490,8 +492,8 @@ body{
     box-shadow: 0 2px 8px rgba(0,0,0,0.25);
     border-radius: 15px;
  
-
    }
+
 
    .content-title-tab{
    display:flex;
@@ -537,9 +539,7 @@ body{
     font-weight: 600;
     color:rgb(116, 116, 116);
    }
-   .menu-view{
-    
-   }
+  
    .close-view{
      width:36px;
     height:36px;
@@ -564,6 +564,9 @@ body{
     display:flex;
     flex:1;
     
+   }
+   .content-img{
+    width:530px;
    }
 
    .content-like-tab{
@@ -591,6 +594,7 @@ body{
      height:20px;
        padding-left:10px;
      padding-top:8px;
+  
    }
    .share-view{
     display:flex;
